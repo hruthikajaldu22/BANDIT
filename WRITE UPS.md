@@ -19,7 +19,8 @@ PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
 ---
 # level 2 --> level 3
 In this file the password is stored in --spaces in this filename-- the problem here is linux treats every space also a directory that means here it is considering spaces in this filename as seperate directories to solve this problem i used the command
-```cat "./--spaces in this filename--" 
+```
+cat "./--spaces in this filename--" 
 ```
 So now it treats it as one directory instead of seperate directories
 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME

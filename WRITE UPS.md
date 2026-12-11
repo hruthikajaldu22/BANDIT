@@ -103,3 +103,34 @@ by this i got the decoded text which contained my next level password
 pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
 ---
 # level 11 --> level 12
+In this level file consists of text which is rotated by 13 positions then by using a combination of trace and cat command as followed i got my normal text before rotation
+```
+cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
+```
+by this command i succesfully found my next level password 
+GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
+---
+# level 12 --> level 13
+In this level i got a hexadump file which is repeatedly compressed  so to solve this i was decompressing in every step
+the commands i used are
+first i created a temporary directory and in that by reading  the format in the file i am unziping with specific commands 
+then i found the password for the next level 
+qQYQiHOBPR8zR61qxYqX45quvihF2uzk
+---
+# level 13 --> level 14
+In this level the password is not directly given but i need to build an ssh connection by using ssh private key so for that first i found out that file name then i exited from bandit server and entered local server then by using scp i securely copied the key from bandit to my local host then i changed the file permissions only for owner then finally when i logged into bandit 14 with command
+```
+ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
+```
+then i succsefully logged into my next level
+# level 14 --> level 15
+In this level i was logged as bandit14 without having that password and i need to establish a network connection with 30000 port the problem is i haven't found out the current level password which i need to type there so what i have done is by using this commands
+```
+ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
+cat /etc/bandit_pass/bandit14
+nc localhost 30000
+```
+so that i succsefully got my current and next level password 
+current : aaWecNkG4FhxJQxz07uiwzVP6bJiYS65
+next : pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
+---

@@ -187,6 +187,3 @@ terminal 2
 then i got my password after typing my current level password in terminal 1
 #### bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY
 ---
-```
-then i got my next level password is 
-bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY
